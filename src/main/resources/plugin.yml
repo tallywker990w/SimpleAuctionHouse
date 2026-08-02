@@ -1,0 +1,23 @@
+name: SimpleAuctionHouse
+version: '1.0.0'
+main: com.lifesteal.auction.AuctionPlugin
+api-version: '1.21'
+author: YourName
+description: A simple Vault-based auction house for Lifesteal servers.
+depend: [Vault]
+
+commands:
+  auction:
+    description: Open the auction house
+    aliases: [ah]
+    usage: /auction [sell <price>|collect]
+    permission: auctionhouse.use
+    permission-message: You don't have permission to use the auction house.
+
+permissions:
+  auctionhouse.use:
+    description: Allows use of the auction house
+    default: true
+  auctionhouse.admin:
+    description: Allows admin commands (remove any listing, clear, etc)
+    default: op
