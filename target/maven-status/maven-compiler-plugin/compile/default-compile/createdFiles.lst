@@ -1,0 +1,8 @@
+com\lifesteal\auction\storage\AuctionStorage.class
+com\lifesteal\auction\EconomyManager.class
+com\lifesteal\auction\gui\AuctionGui.class
+com\lifesteal\auction\models\Listing.class
+com\lifesteal\auction\AuctionPlugin.class
+com\lifesteal\auction\gui\AuctionGuiListener.class
+com\lifesteal\auction\commands\AuctionCommand.class
+com\lifesteal\auction\gui\AuctionGuiHolder.class
